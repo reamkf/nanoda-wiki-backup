@@ -1,0 +1,149 @@
+[-]目次
+-[[関連ページ>#dojo_pages]]
+-[[敵情報>#dojo_kouryaku]]
+--[[強敵情報早見表>#enemy_hayamihyou]]
+--[[月曜日 フレンドリー属性有利>#dojo_getu]]
+--[[火曜日 ファニー属性有利>#dojo_ka]]
+--[[水曜日 リラックス属性有利>#dojo_sui]]
+--[[木曜日 アクティブ属性有利>#dojo_moku]]
+--[[金曜日 ラブリー属性有利>#dojo_kin]]
+--[[土曜日 マイペース属性有利>#dojo_do]]
+--[[日曜日 リラックス属性有利>#dojo_niti]]
+[END]
+
+&aname(dojo_pages)
+*関連ページ
+-[[シーサーバル道場・概要]]
+-[[シーサーバル道場・基本戦術]]
+-[[<< 前のシーズン>シーサーバル道場（β2-39）]]
+-[[じょーとー獅子道場（2026年12月～2027年1月）]]
+-[[状態異常]]
+-[[スキル効果別フレンズ一覧]]
+-[[地形]]
+
+*地形
+このシーズンの地形は「道場(夜)」です。
+地形条件の効果を持つフレンズ・フォトは[[こちら>地形]]
+
+&aname(dojo_kouryaku)
+*敵情報
+
+&aname(enemy_hayamihyou)
+**強敵情報早見表
+{| class="custom-css" style="table-layout: fixed;"
+|r[bgcolor(#cccccc)]:~center:月曜日|center:火曜日|center:水曜日|center:木曜日|
+|r[bgcolor(#f8f8f8)]:center:&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/iOxeR0XSqi.png,70,no_link)|center:&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/4Hcln57BP8.png,70,no_link)|center:&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/E7uw6Ryabn.png,70,no_link)|center:&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/VtMhPIfdW9.png,70,no_link)|
+|びりびり攻撃|からげんき攻撃|くたくた攻撃|くらくら攻撃|
+|あせあせ攻撃|あせあせ攻撃|ばてばてヒリヒリ攻撃|ぼんやりうっかり攻撃|
+|ぼんやりうっかり攻撃|ちぐはぐリズム攻撃|どく攻撃|しょんぼりきぶん攻撃|
+|MP減少攻撃（有利属性以外）|MP減少攻撃（有利属性以外）|MP減少攻撃（有利属性以外）|MP減少攻撃（有利属性以外）|
+|r[bgcolor(#cccccc)]:~center:金曜日|center:土曜日|center:日曜日||
+|r[bgcolor(#f8f8f8)]:center:&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/e3eENTcipo.png,70,no_link)|center:&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/aRQ6z1VvsU.png,70,no_link)|center:&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/yh_ZlCgYuz.png,70,no_link)||
+|くらくら攻撃|からげんき攻撃|ちぐはぐリズム攻撃||
+|からげんき攻撃|ばてばてヒリヒリ攻撃|どく攻撃||
+|すやすや攻撃|全体大ダメージ攻撃|全体大ダメージ攻撃||
+|MP減少攻撃（有利属性以外）|MP減少攻撃（有利属性以外）|MP減少攻撃（有利属性以外）||
+|}
+
+&aname(dojo_getu)
+**月曜日 フレンドリー属性有利
+&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/iOxeR0XSqi.png,70)
+◆びりびり攻撃、あせあせ攻撃、ぼんやりうっかり攻撃、MP減少攻撃（有利属性以外）
+◆特殊ギミック：不明
+
+コピペ元候補：
+-[[β2-35水曜>シーサーバル道場（β2-35）#dojo_sui]]：はねかえし→ぼんやりうっかり攻撃
+
+行動内容詳細
+未調査
+
+&aname(dojo_ka)
+**火曜日 ファニー属性有利
+&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/4Hcln57BP8.png,70)
+◆からげんき攻撃、あせあせ攻撃、ちぐはぐリズム攻撃、MP減少攻撃（有利属性以外）
+◆特殊ギミック：不明
+◆大技チャージ24回 基本5, 9T目
+
+コピペ元候補：
+-[[β2-33木曜>シーサーバル道場（β2-33）#dojo_moku]]：ひやひや攻撃→あせあせ攻撃、ズキンズキン攻撃→ちぐはぐリズム攻撃
+
+行動内容詳細
+単体多段攻撃──からげんき3T
+全体攻撃──あせあせ3T
+単体攻撃──ちぐはぐリズム3T
+全体大技──付加効果なし
+
+行動表
+||w(160)|w(160)|c
+|r[bgcolor(#dcdcdc)]:~ターン|center:1回目行動|center:2回目行動|
+|1|単体多段攻撃~~&size(10){からげんき3T}|ランダム2体攻撃|
+|2|ランダム2体攻撃|全体攻撃~~&size(10){あせあせ3T}|
+|3|単体攻撃~~&size(10){ちぐはぐリズム3T}|単体攻撃~~&size(10){ちぐはぐリズム3T}|
+|4|単体多段攻撃~~&size(10){からげんき3T}|ランダム2体攻撃|
+|5|ランダム2体攻撃|全体攻撃~~&size(10){あせあせ3T}|
+|6|単体攻撃~~&size(10){ちぐはぐリズム3T}|単体攻撃~~&size(10){ちぐはぐリズム3T}|
+|7|単体多段攻撃~~&size(10){からげんき3T}|ランダム2体攻撃|
+|8|ランダム2体攻撃|全体攻撃~~&size(10){あせあせ3T}|
+|9|単体攻撃~~&size(10){ちぐはぐリズム3T}|単体攻撃~~&size(10){ちぐはぐリズム3T}|
+|10|単体多段攻撃~~&size(10){からげんき3T}|ランダム2体攻撃|
+|!bgcolor(white):大技|>|付加効果なし~~&size(10){チャージ24回 基本5, 9T目}|
+
+&aname(dojo_sui)
+**水曜日 リラックス属性有利
+&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/E7uw6Ryabn.png,70)
+◆くたくた攻撃、ばてばてヒリヒリ攻撃、どく攻撃、MP減少攻撃（有利属性以外）
+◆特殊ギミック：不明
+
+行動内容詳細
+未調査
+
+&aname(dojo_moku)
+**木曜日 アクティブ属性有利
+&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/VtMhPIfdW9.png,70)
+◆くらくら攻撃、ぼんやりうっかり攻撃、しょんぼりきぶん攻撃、MP減少攻撃（有利属性以外）
+◆特殊ギミック：不明
+
+コピペ元候補：
+-[[β2-17日曜>シーサーバル道場（β2-17）#dojo_niti]]：ズキンズキン攻撃→ぼんやりうっかり攻撃
+-[[β2-8土曜>シーサーバル道場（β2-8）#dojo_do]]：ルンルンきぶん→しょんぼりきぶん攻撃
+
+行動内容詳細
+未調査
+
+&aname(dojo_kin)
+**金曜日 ラブリー属性有利
+&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/e3eENTcipo.png,70)
+◆くらくら攻撃、からげんき攻撃、すやすや攻撃、MP減少攻撃（有利属性以外）
+◆特殊ギミック：不明
+
+コピペ元候補：
+-[[β2-30金曜>シーサーバル道場（β2-30）#dojo_kin]]：ぼんやりうっかり攻撃→すやすや攻撃
+-[[β2-35火曜>シーサーバル道場（β2-35）#dojo_ka]]：ロストフラッグ攻撃→すやすや攻撃
+
+行動内容詳細
+未調査
+
+&aname(dojo_do)
+**土曜日 マイペース属性有利
+&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/aRQ6z1VvsU.png,70)
+◆からげんき攻撃、ばてばてヒリヒリ攻撃、全体大ダメージ攻撃、MP減少攻撃（有利属性以外）
+◆特殊ギミック：不明
+
+コピペ元候補：
+-[[β2-36土曜>シーサーバル道場（β2-36）#dojo_do]]：くらくら攻撃→ばてばてヒリヒリ攻撃
+-[[β2-22土曜>シーサーバル道場（β2-22）#dojo_do]]：しょんぼりきぶん攻撃→からげんき攻撃
+
+行動内容詳細
+未調査
+
+&aname(dojo_niti)
+**日曜日 リラックス属性有利
+&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/yh_ZlCgYuz.png,70)
+◆ちぐはぐリズム攻撃、どく攻撃、全体大ダメージ攻撃、MP減少攻撃（有利属性以外）
+◆特殊ギミック：不明
+
+コピペ元候補：
+-[[β2-29水曜>シーサーバル道場（β2-29）#dojo_sui]]：くたくた攻撃→ちぐはぐリズム攻撃
+
+行動内容詳細
+未調査

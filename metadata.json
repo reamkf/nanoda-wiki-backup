@@ -1,7 +1,7 @@
 {
   "version": 1,
   "wikiBaseUrl": "https://seesaawiki.jp/kemono_friends3_5ch",
-  "fetchedAt": "2026-11-29T02:42:17.871Z",
+  "fetchedAt": "2026-11-30T16:09:12.845Z",
   "pages": [
     {
       "name": "MenuBar1",
@@ -23,9 +23,9 @@
       "name": "じょーとー獅子道場・概要",
       "url": "https://seesaawiki.jp/kemono_friends3_5ch/d/%a4%b8%a4%e7%a1%bc%a4%c8%a1%bc%bb%e2%bb%d2%c6%bb%be%ec%a1%a6%b3%b5%cd%d7",
       "contentFile": "じょーとー獅子道場・概要.seesaawiki",
-      "remoteUpdatedAt": "2026-10-12T11:36:48.000Z",
+      "remoteUpdatedAt": "2026-11-30T15:27:50.000Z",
       "deleted": false,
-      "localUpdatedAt": "2026-10-12T11:36:48.000Z"
+      "localUpdatedAt": "2026-11-30T15:27:50.000Z"
     },
     {
       "name": "テストページ2",
@@ -87,8 +87,8 @@
       "name": "シーサーバル道場（β2-39）",
       "url": "https://seesaawiki.jp/kemono_friends3_5ch/d/%a5%b7%a1%bc%a5%b5%a1%bc%a5%d0%a5%eb%c6%bb%be%ec%a1%ca%a6%c22%2d39%a1%cb",
       "contentFile": "シーサーバル道場（β2-39）.seesaawiki",
-      "remoteUpdatedAt": "2026-11-28T08:33:59.000Z",
-      "localUpdatedAt": "2026-11-27T09:24:44.000Z",
+      "remoteUpdatedAt": "2026-11-30T15:28:30.000Z",
+      "localUpdatedAt": "2026-11-30T15:28:30.000Z",
       "deleted": false
     },
     {
@@ -119,7 +119,7 @@
       "name": "ちからくらべ",
       "url": "https://seesaawiki.jp/kemono_friends3_5ch/d/%a4%c1%a4%ab%a4%e9%a4%af%a4%e9%a4%d9",
       "contentFile": "ちからくらべ.seesaawiki",
-      "remoteUpdatedAt": "2026-11-24T18:29:12.000Z",
+      "remoteUpdatedAt": "2026-11-29T03:08:49.000Z",
       "localUpdatedAt": "2026-11-24T18:29:12.000Z",
       "deleted": false
     },
@@ -223,8 +223,8 @@
       "name": "シーサーバル道場（β2-38）",
       "url": "https://seesaawiki.jp/kemono_friends3_5ch/d/%a5%b7%a1%bc%a5%b5%a1%bc%a5%d0%a5%eb%c6%bb%be%ec%a1%ca%a6%c22%2d38%a1%cb",
       "contentFile": "シーサーバル道場（β2-38）.seesaawiki",
-      "remoteUpdatedAt": "2026-10-03T06:33:04.000Z",
-      "localUpdatedAt": "2026-10-03T06:33:04.000Z",
+      "remoteUpdatedAt": "2026-11-30T15:28:03.000Z",
+      "localUpdatedAt": "2026-11-30T15:28:03.000Z",
       "deleted": false
     },
     {
@@ -3599,7 +3599,7 @@
       "name": "グリズリー",
       "url": "https://seesaawiki.jp/kemono_friends3_5ch/d/%a5%b0%a5%ea%a5%ba%a5%ea%a1%bc",
       "contentFile": "グリズリー.seesaawiki",
-      "remoteUpdatedAt": "2026-11-27T14:31:57.000Z",
+      "remoteUpdatedAt": "2026-11-29T15:51:12.000Z",
       "localUpdatedAt": "2026-11-27T14:31:57.000Z",
       "deleted": false
     },
@@ -14066,6 +14066,30 @@
       "remoteUpdatedAt": "2026-11-29T02:42:01.000Z",
       "deleted": false,
       "localUpdatedAt": "2026-11-29T02:42:01.000Z"
+    },
+    {
+      "name": "シーサーバル道場（β2-40）",
+      "url": "https://seesaawiki.jp/kemono_friends3_5ch/d/%a5%b7%a1%bc%a5%b5%a1%bc%a5%d0%a5%eb%c6%bb%be%ec%a1%ca%a6%c22%2d40%a1%cb",
+      "contentFile": "シーサーバル道場（β2-40）.seesaawiki",
+      "remoteUpdatedAt": "2026-11-30T15:49:52.000Z",
+      "deleted": false,
+      "localUpdatedAt": "2026-11-30T15:49:52.000Z"
+    },
+    {
+      "name": "じょーとー獅子道場（2026年12月～2027年1月）",
+      "url": "https://seesaawiki.jp/kemono_friends3_5ch/d/%a4%b8%a4%e7%a1%bc%a4%c8%a1%bc%bb%e2%bb%d2%c6%bb%be%ec%a1%ca2026%c7%af12%b7%ee%a1%c12027%c7%af1%b7%ee%a1%cb",
+      "contentFile": "じょーとー獅子道場（2026年12月～2027年1月）.seesaawiki",
+      "remoteUpdatedAt": "2026-11-30T16:09:09.000Z",
+      "deleted": false,
+      "localUpdatedAt": "2026-11-30T16:09:09.000Z"
+    },
+    {
+      "name": "じょーとー獅子道場（2026年10月～11月）",
+      "url": "https://seesaawiki.jp/kemono_friends3_5ch/d/%a4%b8%a4%e7%a1%bc%a4%c8%a1%bc%bb%e2%bb%d2%c6%bb%be%ec%a1%ca2026%c7%af10%b7%ee%a1%c111%b7%ee%a1%cb",
+      "contentFile": "じょーとー獅子道場（2026年10月～11月）.seesaawiki",
+      "remoteUpdatedAt": "2026-11-30T15:27:42.000Z",
+      "deleted": false,
+      "localUpdatedAt": "2026-11-30T15:27:42.000Z"
     }
   ]
 }

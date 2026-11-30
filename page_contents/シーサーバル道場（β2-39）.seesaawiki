@@ -1,6 +1,5 @@
-// &color(#ff0000){''&size(18){※このページは2026/11/30までのβ2シーズン39の攻略ページです}''}
-// β2シーズン40の攻略は[[%%%こちら%%%>シーサーバル道場（β2-40）]]
-// β2シーズン40攻略は[[%%%こちら%%%>シーサーバル道場（β2-40）]]、最新の攻略ページは[[%%%メニュー%%%>MenuBar1]]へ
+&color(#ff0000){''&size(18){※このページは2026/11/30までのβ2シーズン39の攻略ページです}''}
+β2シーズン40の攻略は[[%%%こちら%%%>シーサーバル道場（β2-40）]]
 [-]目次
 //#contents(2)
 -[[関連ページ>#dojo_pages]]
@@ -22,7 +21,7 @@
 -[[シーサーバル道場・概要]]
 -[[シーサーバル道場・基本戦術]]
 -[[<< 前のシーズン>シーサーバル道場（β2-38）]]
-//-[[次のシーズン &#62;&#62;>シーサーバル道場（β2-40）]]
+-[[次のシーズン &#62;&#62;>シーサーバル道場（β2-40）]]
 
 -[[状態異常]]
 -[[スキル効果別フレンズ一覧]]
@@ -862,7 +861,46 @@ MPを配布できるフレンズも同様
 [END]
 **金曜日 ラブリー属性有利
 [+]後期
-&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/bgx7m5eBAQ.png,300)
+// &ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/bgx7m5eBAQ.png,300)
+今回集計日：2026/11/28 午後
+前回集計日：2026/10/31 午後
+
+{| style="min-width: 1100px"
+|~bgcolor(#dcdcdc):順位|>|bgcolor(#dcdcdc):キャラクター名|bgcolor(#dcdcdc):採用率(前回比)|~bgcolor(#dcdcdc):スコア順（前回比）|>|>|>|>|~bgcolor(#dcdcdc):スコア上位パーティー|
+|1|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/i23EU2HySI.png,55,no_link)|[[イエウサギ]]|97%(+0%)|1位(+0)(未使用:52位)|レオ|イロワケイルカ|赤龍|イエウサギ|ムック|
+|2|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/oJxhXJqdYV.png,55,no_link)|[[赤龍]]|71%(&color(#009e25){+3%})|1位(+0)(未使用:5位)|レオ|イロワケイルカ|赤龍|イエウサギ|ムック|
+|3|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/02710a57970f93d5.png,55,no_link)|[[イロワケイルカ]]|62%(+0%)|1位(+0)(未使用:6位)|レオ|イロワケイルカ|赤龍|イエウサギ|ムック|
+|4|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/1b0c4d2a795b1504.png,55,no_link)|[[おとどちゃん]]|47%(&color(#009e25){+3%})|2位(&color(#ff0000){-1})|レオ|イロワケイルカ|赤龍|おとどちゃん|イエウサギ|
+|5|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/xgdusVWP4S.png,55,no_link)|&size(10){&color(#ff0000){【隻眼の悪魔†】}}~~[[オーストラリアデビル>【隻眼の悪魔†】オーストラリアデビル]]|35%(&color(#ff0000){-2%})|5位(&color(#ff0000){-1})|イロワケイルカ|イエウサギ|&size(10){&color(#ff0000){【神代の白き翼】}}~~ヤタガラス|&size(10){&color(#ff0000){【隻眼の悪魔†】}}~~オーストラリアデビル|おとどちゃん|
+|6|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/88e404505c537c9f.png,55,no_link)|&size(10){&color(#ff0000){【神代の白き翼】}}~~[[ヤタガラス>【神代の白き翼】ヤタガラス]]|31%(&color(#009e25){+1%})|5位(&color(#009e25){+1})|イロワケイルカ|イエウサギ|&size(10){&color(#ff0000){【神代の白き翼】}}~~ヤタガラス|&size(10){&color(#ff0000){【隻眼の悪魔†】}}~~オーストラリアデビル|おとどちゃん|
+|7|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/c02843b7f16a9336.png,55,no_link)|[[レオ]]|28%(&color(#009e25){+1%})|1位(+0)(未使用:5位)|レオ|イロワケイルカ|赤龍|イエウサギ|ムック|
+|8|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/3uz136QSMZ.png,55,no_link)|[[ウミネコ]]|19%(&color(#009e25){+1%})|20位(&color(#009e25){+2})|ヌエ|赤龍|イロワケイルカ|イエウサギ|ウミネコ|
+|9|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/fLg2dTlEHI.jpg,55,no_link)|[[ムック]]|17%(+0%)|1位(&color(#009e25){+1})(未使用:2位)|レオ|イロワケイルカ|赤龍|イエウサギ|ムック|
+|9|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/KLGH2s1YMJ.png,55,no_link)|[[ヌエ]]|17%(&color(#ff0000){-1%})|7位(&color(#009e25){+7})|赤龍|ヌエ|おとどちゃん|イエウサギ|ムック|
+|9|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/ENdwwRjKj3.png,55,no_link)|[[ステラーカイギュウ]]|17%(&color(#ff0000){-1%})|15位(&color(#ff0000){-3})|イエウサギ|ギュウマオウ|赤龍|ステラーカイギュウ|イロワケイルカ|
+|9|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/l5qnuAd1yF.png,55,no_link)|&size(10){&color(#ff0000){【オシャレリーダー】}}~~[[チャップマンシマウマ>【オシャレリーダー】チャップマンシマウマ]]|17%(&color(#009e25){+2%})|16位(+0)|&size(10){&color(#ff0000){【神代の白き翼】}}~~ヤタガラス|イロワケイルカ|イエウサギ|&size(10){&color(#ff0000){【オシャレリーダー】}}~~チャップマンシマウマ|おとどちゃん|
+|13|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/og49TAmppg.png,55,no_link)|&size(10){&color(#ff0000){【夏の日の思い出は毒とともに】}}~~[[コモドドラゴン>【夏の日の思い出は毒とともに】コモドドラゴン]]|9%(+0%)|27位(&color(#009e25){+5})|&size(10){&color(#ff0000){【夏の日の思い出は毒とともに】}}~~コモドドラゴン|&size(10){&color(#ff0000){【オシャレリーダー】}}~~チャップマンシマウマ|イワハイラックス|イエウサギ|おとどちゃん|
+|14|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/1959d6ff7c325098.png,55,no_link)|[[ギュウマオウ]]|7%(&color(#009e25){+1%})|6位(&color(#ff0000){-1})|赤龍|おとどちゃん|ギュウマオウ|イエウサギ|ムック|
+|15|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/ou8aOm6uRy.png,55,no_link)|[[ヤンバルクイナ]]|3%(+0%)|24位(&color(#009e25){+14})|ギュウマオウ|赤龍|イロワケイルカ|イエウサギ|ヤンバルクイナ|
+|15|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/Cuobzmvxhs.png,55,no_link)|[[ニホンカワウソ]]|3%(+0%)|41位(&color(#ff0000){-11})|&size(10){&color(#ff0000){【神代の白き翼】}}~~ヤタガラス|イロワケイルカ|ニホンカワウソ|&size(10){&color(#ff0000){【隻眼の悪魔†】}}~~オーストラリアデビル|イエウサギ|
+|15|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/1I3hrhVNeA.png,55,no_link)|[[フクロミツスイ]]|3%(+0%)|57位(&color(#009e25){+6})|&size(10){&color(#ff0000){【神代の白き翼】}}~~ヤタガラス|赤龍|イロワケイルカ|イエウサギ|フクロミツスイ|
+|18|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/__aX6Xvew1.png,55,no_link)|[[イワハイラックス]]|2%(&color(#ff0000){-1%})|27位(&color(#009e25){+18})|&size(10){&color(#ff0000){【夏の日の思い出は毒とともに】}}~~コモドドラゴン|&size(10){&color(#ff0000){【オシャレリーダー】}}~~チャップマンシマウマ|イワハイラックス|イエウサギ|おとどちゃん|
+|18|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/04XigxPsZS.png,55,no_link)|&size(10){&color(#ff0000){【さいきょーあいどる！】}}~~[[ホワイトサーバル>【さいきょーあいどる！】ホワイトサーバル]]|2%(&color(#ff0000){-1%})|46位(&color(#009e25){+6})|イエウサギ|ウミネコ|&size(10){&color(#ff0000){【さいきょーあいどる！】}}~~ホワイトサーバル|ステラーカイギュウ|イロワケイルカ|
+|18|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/uV31r544lk.jpg,55,no_link)|[[コウノトリ]]|2%(+0%)|61位(&color(#009e25){+10})|レオ|赤龍|コウノトリ|イエウサギ|イロワケイルカ|
+|18|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/2H3kxsYSVd.png,55,no_link)|[[マネキネコ]]|2%(+0%)|70位(&color(#ff0000){-23})|&size(10){&color(#ff0000){【神代の白き翼】}}~~ヤタガラス|マネキネコ|赤龍|おとどちゃん|イエウサギ|
+|18|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/9mL43IcJUm.png,55,no_link)|[[テングコウモリ]]|2%(&color(#ff0000){-1%})|84位(&color(#ff0000){-12})|ステラーカイギュウ|テングコウモリ|ウミネコ|赤龍|&size(10){&color(#ff0000){【神代の白き翼】}}~~ヤタガラス|
+|23|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/c38029a16e488bc0.png,55,no_link)|[[キンカク]]|1%(+0%)|10位(&color(#009e25){+3})|キンカク|赤龍|&size(10){&color(#ff0000){【隻眼の悪魔†】}}~~オーストラリアデビル|イエウサギ|イロワケイルカ|
+|23|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/6eec5f89aec98d02.png,55,no_link)|[[ヤマネ]]|1%(&color(#ff0000){-1%})|36位(&color(#ff0000){-4})|&size(10){&color(#ff0000){【夏の日の思い出は毒とともに】}}~~コモドドラゴン|イエウサギ|レオ|ヤマネ|おとどちゃん|
+|23|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/kYvgsDUsKs.png,55,no_link)|[[ジョフロイネコ]]|1%(+0%)|45位(&color(#009e25){+10})|赤龍|&size(10){&color(#ff0000){【隻眼の悪魔†】}}~~オーストラリアデビル|ジョフロイネコ|イエウサギ|ムック|
+|23|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/bc0c5c0712b1cb0f.png,55,no_link)|[[エジプトルーセットオオコウモリ]]|1%(&color(#ff0000){-3%})|65位(&color(#ff0000){-25})|ギュウマオウ|イロワケイルカ|おとどちゃん|イエウサギ|エジプトルーセットオオコウモリ|
+|23|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/alrX1f5CTZ.jpg,55,no_link)|[[シマハイイロギツネ]]|1%(+0%)|87位(&color(#009e25){+1})|赤龍|イエウサギ|ニホンカワウソ|&size(10){&color(#ff0000){【隻眼の悪魔†】}}~~オーストラリアデビル|シマハイイロギツネ|
+|23|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/ozPnKB6ezu.png,55,no_link)|[[タチコマ type-H]]|1%(&color(#009e25){NEW})|94位|ホワイトライオン|テングコウモリ|ウミネコ|赤龍|タチコマ type-H|
+|23|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/WR9Q0QW7eD.png,55,no_link)|[[ホワイトライオン]]|1%(&color(#009e25){NEW})|94位|ホワイトライオン|テングコウモリ|ウミネコ|赤龍|タチコマ type-H|
+|}
+
+※1位の人のスコア：23億5500万7218(前回比:&color(#009e25){+8167万8956})
+※10位の人のスコア：7億9661万2029(前回比:&color(#009e25){+1億0536万8048})
+※100位の人のスコア：1億2342万5766(前回比:&color(#009e25){+2080万9620})
 [END]
 [+]前期
 // &ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/bgx7m5eBAQ.png,300)
@@ -909,7 +947,48 @@ MPを配布できるフレンズも同様
 [END]
 **土曜日 マイペース属性有利
 [+]後期
-&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/bgx7m5eBAQ.png,300)
+// &ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/bgx7m5eBAQ.png,300)
+今回集計日：2026/11/29 午後
+前回集計日：2026/10/25 午後
+
+{| style="min-width: 1100px"
+|~bgcolor(#dcdcdc):順位|>|bgcolor(#dcdcdc):キャラクター名|bgcolor(#dcdcdc):採用率(前回比)|~bgcolor(#dcdcdc):スコア順（前回比）|>|>|>|>|~bgcolor(#dcdcdc):スコア上位パーティー|
+|1|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/8b4125c51f4b6fd0.png,55,no_link)|[[サゴジョウ]]|79%(&color(#009e25){+5%})|1位(+0)(未使用:18位)|アンゴル=モア|サゴジョウ|タテゴトアザラシ|&size(10){&color(#ff0000){【優秀な助手の出番なのです】}}~~ワシミミズク|N・ハイランドワイルドドッグ|
+|2|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/vhyD1ST6Ug.png,55,no_link)|[[タテゴトアザラシ]]|78%(&color(#009e25){+2%})|1位(+0)(未使用:32位)|アンゴル=モア|サゴジョウ|タテゴトアザラシ|&size(10){&color(#ff0000){【優秀な助手の出番なのです】}}~~ワシミミズク|N・ハイランドワイルドドッグ|
+|3|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/LDplRPztb9.jpg,55,no_link)|[[セイウチ]]|63%(&color(#009e25){+4%})|4位(+0)|セイウチ|タテゴトアザラシ|山本五郎左衛門|&size(10){&color(#ff0000){【優秀な助手の出番なのです】}}~~ワシミミズク|サゴジョウ|
+|4|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/0TILmOudCs.png,55,no_link)|[[山本五郎左衛門]]|59%(&color(#009e25){+2%})|2位(+0)|山本五郎左衛門|アゴヒゲアザラシ|タテゴトアザラシ|サゴジョウ|&size(10){&color(#ff0000){【優秀な助手の出番なのです】}}~~ワシミミズク|
+|5|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/cwJvo4ggA1.png,55,no_link)|[[シーサー・ライト]]|39%(&color(#ff0000){-4%})|13位(&color(#ff0000){-2})|山本五郎左衛門|タテゴトアザラシ|サゴジョウ|N・ハイランドワイルドドッグ|シーサー・ライト|
+|6|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/Hl2Ta8pAYu.png,55,no_link)|&size(10){&color(#ff0000){【優秀な助手の出番なのです】}}~~[[ワシミミズク>【優秀な助手の出番なのです】ワシミミズク]]|35%(&color(#ff0000){-1%})|1位(+0)(未使用:5位)|アンゴル=モア|サゴジョウ|タテゴトアザラシ|&size(10){&color(#ff0000){【優秀な助手の出番なのです】}}~~ワシミミズク|N・ハイランドワイルドドッグ|
+|7|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/ad0841f06d55a847.png,55,no_link)|[[アンゴル=モア]]|23%(&color(#ff0000){-3%})|1位(+0)(未使用:2位)|アンゴル=モア|サゴジョウ|タテゴトアザラシ|&size(10){&color(#ff0000){【優秀な助手の出番なのです】}}~~ワシミミズク|N・ハイランドワイルドドッグ|
+|8|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/GdHCVmBFy3.png,55,no_link)|[[N・ハイランドワイルドドッグ]]|20%(&color(#ff0000){-2%})|1位(+0)(未使用:2位)|アンゴル=モア|サゴジョウ|タテゴトアザラシ|&size(10){&color(#ff0000){【優秀な助手の出番なのです】}}~~ワシミミズク|N・ハイランドワイルドドッグ|
+|8|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/V6HumHU2iF.png,55,no_link)|[[クラハシコウ]]|20%(+0%)|21位(&color(#009e25){+2})|コアラ|クラハシコウ|サゴジョウ|タテゴトアザラシ|&size(10){&color(#ff0000){【ハツラツなつっこ！】}}~~バンドウイルカ|
+|10|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/rXQwAM939s.png,55,no_link)|[[アゴヒゲアザラシ]]|17%(&color(#009e25){+3%})|2位(+0)|山本五郎左衛門|アゴヒゲアザラシ|タテゴトアザラシ|サゴジョウ|&size(10){&color(#ff0000){【優秀な助手の出番なのです】}}~~ワシミミズク|
+|11|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/lYbUTg72cH.png,55,no_link)|[[カワラバト]]|16%(&color(#ff0000){-1%})|11位(&color(#009e25){+4})|山本五郎左衛門|サゴジョウ|カワラバト|N・ハイランドワイルドドッグ|タテゴトアザラシ|
+|12|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/fLg2dTlEHI.jpg,55,no_link)|[[ムック]]|13%(&color(#009e25){+2%})|5位(&color(#ff0000){-2})|&size(10){&color(#ff0000){【ハツラツなつっこ！】}}~~バンドウイルカ|サゴジョウ|タテゴトアザラシ|アゴヒゲアザラシ|ムック|
+|13|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/ZMtL8C7ycK.png,55,no_link)|&size(10){&color(#ff0000){【ハツラツなつっこ！】}}~~[[バンドウイルカ>【ハツラツなつっこ！】バンドウイルカ]]|8%(&color(#009e25){+3%})|5位(&color(#009e25){+4})|&size(10){&color(#ff0000){【ハツラツなつっこ！】}}~~バンドウイルカ|サゴジョウ|タテゴトアザラシ|アゴヒゲアザラシ|ムック|
+|14|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/300b83fb6ca70ad7.png,55,no_link)|[[ヨーロッパビーバー]]|6%(&color(#ff0000){-2%})|6位(&color(#ff0000){-2})|アンゴル=モア|サゴジョウ|タテゴトアザラシ|セイウチ|ヨーロッパビーバー|
+|15|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/PigTrYEnQM.png,55,no_link)|[[コアラ]]|5%(&color(#ff0000){-2%})|21位(&color(#009e25){+2})|コアラ|クラハシコウ|サゴジョウ|タテゴトアザラシ|&size(10){&color(#ff0000){【ハツラツなつっこ！】}}~~バンドウイルカ|
+|16|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/t3OZxqEVvK.png,55,no_link)|[[キンシャチ]]|4%(&color(#ff0000){-2%})|77位(&color(#ff0000){-10})|クラハシコウ|セイウチ|キンシャチ|サゴジョウ|シーサー・ライト|
+|17|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/lFmA8Dbn0W.jpg,55,no_link)|[[オオサイチョウ]]|2%(+0%)|88位(&color(#ff0000){-8})|シーサー・ライト|セイウチ|オオサイチョウ|クラハシコウ|山本五郎左衛門|
+|18|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/dc8c89b9de316d66.png,55,no_link)|[[カナダカワウソ]]|1%(+0%)|22位(&color(#ff0000){-5})|カナダカワウソ|カワラバト|セイウチ|タテゴトアザラシ|サゴジョウ|
+|18|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/pY6GXcy9dN.png,55,no_link)|[[アジアゴールデンキャット]]|1%(+0%)|33位(&color(#009e25){+33})|シーサー・ライト|&size(10){&color(#ff0000){【優秀な助手の出番なのです】}}~~ワシミミズク|アジアゴールデンキャット|セイウチ|カワラバト|
+|18|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/Akrh9z4Tbc.png,55,no_link)|[[アカカンガルー]]|1%(+0%)|38位(&color(#ff0000){-18})|山本五郎左衛門|タテゴトアザラシ|アカカンガルー|サゴジョウ|ムック|
+|18|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/OV6KsZOCBH.png,55,no_link)|[[カマイタチ・切]]|1%(+0%)|54位(&color(#009e25){+1})|カマイタチ・切|シーサー・ライト|サゴジョウ|セイウチ|クラハシコウ|
+|18|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/91_xiccfsF.png,55,no_link)|[[ヤマバク]]|1%(+0%)|59位(&color(#ff0000){-21})|シーサー・ライト|ヤマバク|アンゴル=モア|セイウチ|サゴジョウ|
+|18|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/fm007pC0HL.png,55,no_link)|&size(10){&color(#ff0000){【なないろにきらめく☆】}}~~[[スカイフィッシュ>【なないろにきらめく☆】スカイフィッシュ]]|1%(&color(#009e25){NEW})|62位|&size(10){&color(#ff0000){【なないろにきらめく☆】}}~~スカイフィッシュ|アゴヒゲアザラシ|シーサー・ライト|&size(10){&color(#ff0000){【優秀な助手の出番なのです】}}~~ワシミミズク|タテゴトアザラシ|
+|18|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/GnVhWzHflj.png,55,no_link)|[[アラスカラッコ]]|1%(+0%)|67位(&color(#ff0000){-24})|サゴジョウ|山本五郎左衛門|アラスカラッコ|タテゴトアザラシ|セイウチ|
+|18|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/ffe59b631353f1a0.png,55,no_link)|[[ターパン]]|1%(&color(#009e25){NEW})|79位|クラハシコウ|サゴジョウ|山本五郎左衛門|ターパン|ヨーロッパビーバー|
+|18|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/pLqgalWouf.png,55,no_link)|[[マメジカ]]|1%(&color(#ff0000){-3%})|82位(&color(#ff0000){-57})|マメジカ|サゴジョウ|山本五郎左衛門|クラハシコウ|タテゴトアザラシ|
+|18|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/7c58c0e7857e6e74.png,55,no_link)|[[東北イタコ]]|1%(&color(#ff0000){-1%})|87位(&color(#ff0000){-39})|東北イタコ|ヨーロッパビーバー|タテゴトアザラシ|シーサー・ライト|N・ハイランドワイルドドッグ|
+|18|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/6JM2Fb43VX-s.png,55,no_link)|[[セーバル]]|1%(+0%)|89位(&color(#009e25){+5})|セーバル|タテゴトアザラシ|サゴジョウ|シーサー・ライト|セイウチ|
+|18|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/a7A6sSrXmM.png,55,no_link)|[[クロトキ]]|1%(+0%)|94位(&color(#ff0000){-14})|クロトキ|セイウチ|クラハシコウ|カワラバト|オオサイチョウ|
+|18|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/F0OH8YP7eS.png,55,no_link)|[[セイリュウ]]|1%(&color(#ff0000){-1%})|95位(&color(#ff0000){-19})|キンシャチ|セイリュウ|シーサー・ライト|セイウチ|カワラバト|
+|}
+
+※1位の人のスコア：17億2698万6724(前回比:&color(#009e25){+4億3536万1570})
+※10位の人のスコア：6億3828万2813(前回比:&color(#009e25){+3243万6968})
+※100位の人のスコア：1億4294万7545(前回比:&color(#009e25){+3078万2297})
+
 [END]
 [+]前期
 // &ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/bgx7m5eBAQ.png,300)
@@ -955,7 +1034,33 @@ MPを配布できるフレンズも同様
 [END]
 **日曜日 アクティブ属性有利
 [+]後期
-&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/bgx7m5eBAQ.png,300)
+// &ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/bgx7m5eBAQ.png,300)
+今回集計日：2026/11/30 午後
+前回集計日：2026/10/26 午後
+
+{| style="min-width: 1100px"
+|~bgcolor(#dcdcdc):順位|>|bgcolor(#dcdcdc):キャラクター名|bgcolor(#dcdcdc):採用率(前回比)|~bgcolor(#dcdcdc):スコア順（前回比）|>|>|>|>|~bgcolor(#dcdcdc):スコア上位パーティー|
+|1|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/B_r0jReY1G.jpg,55,no_link)|[[麒麟]]|100%(+0%)|1位(+0)(未使用:圏外)|白龍|コヨーテ|&size(10){&color(#ff0000){【青い瞳の迷い猫】}}~~マヌルネコ|麒麟|ムック|
+|2|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/xMK0AsbpC0.png,55,no_link)|[[白龍]]|98%(&color(#ff0000){-1%})|1位(+0)(未使用:31位)|白龍|コヨーテ|&size(10){&color(#ff0000){【青い瞳の迷い猫】}}~~マヌルネコ|麒麟|ムック|
+|3|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/Hi2kMKomzy.jpg,55,no_link)|[[コヨーテ]]|88%(&color(#009e25){+5%})|1位(+0)(未使用:25位)|白龍|コヨーテ|&size(10){&color(#ff0000){【青い瞳の迷い猫】}}~~マヌルネコ|麒麟|ムック|
+|4|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/84HSnCMdbd.png,55,no_link)|&size(10){&color(#ff0000){【青い瞳の迷い猫】}}~~[[マヌルネコ>【青い瞳の迷い猫】マヌルネコ]]|71%(&color(#ff0000){-1%})|1位(+0)(未使用:24位)|白龍|コヨーテ|&size(10){&color(#ff0000){【青い瞳の迷い猫】}}~~マヌルネコ|麒麟|ムック|
+|5|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/nK3Slae6Ia.png,55,no_link)|[[ユニコ]]|56%(&color(#ff0000){-2%})|8位(&color(#ff0000){-1})|白龍|ユニコ|麒麟|&size(10){&color(#ff0000){【青い瞳の迷い猫】}}~~マヌルネコ|コヨーテ|
+|6|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/fLg2dTlEHI.jpg,55,no_link)|[[ムック]]|29%(+0%)|1位(+0)(未使用:8位)|白龍|コヨーテ|&size(10){&color(#ff0000){【青い瞳の迷い猫】}}~~マヌルネコ|麒麟|ムック|
+|7|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/6e_ipq1NhI.png,55,no_link)|&size(10){&color(#ff0000){【時代が来たのだ！】}}~~[[アライグマ>【時代が来たのだ！】アライグマ]]|17%(&color(#009e25){+3%})|24位(&color(#ff0000){-5})|麒麟|コヨーテ|白龍|&size(10){&color(#ff0000){【時代が来たのだ！】}}~~アライグマ|ムック|
+|8|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/f7drIXaS3S.jpg,55,no_link)|[[オグロスナギツネ]]|8%(&color(#009e25){+1%})|29位(&color(#009e25){+11})|白龍|麒麟|コヨーテ|&size(10){&color(#ff0000){【青い瞳の迷い猫】}}~~マヌルネコ|オグロスナギツネ|
+|9|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/65542f6b7c6e01dd.png,55,no_link)|[[タママ]]|7%(&color(#ff0000){-1%})|22位(&color(#ff0000){-12})|白龍|&size(10){&color(#ff0000){【青い瞳の迷い猫】}}~~マヌルネコ|タママ|コヨーテ|麒麟|
+|9|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/lrdSpo_rb4.jpg,55,no_link)|[[エメラルドツリーボア]]|7%(+0%)|41位(&color(#009e25){+1})|エメラルドツリーボア|麒麟|ユニコ|&size(10){&color(#ff0000){【青い瞳の迷い猫】}}~~マヌルネコ|白龍|
+|11|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/3f97b8a8582ac5ba.png,55,no_link)|[[《村落獅子》シーサー・レフティ]]|6%(&color(#009e25){NEW})|15位|白龍|&size(10){&color(#ff0000){【青い瞳の迷い猫】}}~~マヌルネコ|《村落獅子》シーサー・レフティ|麒麟|コヨーテ|
+|11|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/cd54077bc455cc66.png,55,no_link)|[[ヤマシマウマ]]|6%(&color(#ff0000){-4%})|45位(&color(#ff0000){-17})|白龍|&size(10){&color(#ff0000){【時代が来たのだ！】}}~~アライグマ|コヨーテ|麒麟|ヤマシマウマ|
+|13|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/92d4b5fb297e34ea.png,55,no_link)|[[東北ずん子]]|4%(&color(#ff0000){-1%})|38位(&color(#ff0000){-9})|東北ずん子|麒麟|白龍|&size(10){&color(#ff0000){【青い瞳の迷い猫】}}~~マヌルネコ|ユニコ|
+|14|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/81dcde155a226b23.png,55,no_link)|[[《村落獅子》シーサー・ライト]]|2%(&color(#009e25){NEW})|31位|麒麟|《村落獅子》シーサー・ライト|コヨーテ|タママ|《村落獅子》シーサー・レフティ|
+|15|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/83de2e4f9275bea2-s.png,55,no_link)|&size(10){&color(#ff0000){【笑顔をお届け！】}}~~[[コツメカワウソ>【笑顔をお届け！】コツメカワウソ]]|1%(&color(#ff0000){-3%})|86位(&color(#ff0000){-27})|白龍|麒麟|コヨーテ|&size(10){&color(#ff0000){【時代が来たのだ！】}}~~アライグマ|&size(10){&color(#ff0000){【笑顔をお届け！】}}~~コツメカワウソ|
+|}
+
+※1位の人のスコア：40億1573万5127(前回比:&color(#009e25){+5億3711万4491})
+※10位の人のスコア：22億1664万1848(前回比:&color(#009e25){+4億7694万9641})
+※100位の人のスコア：5億2229万7847(前回比:&color(#009e25){+7181万9680})
+
 [END]
 [+]前期
 // &ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/bgx7m5eBAQ.png,300)

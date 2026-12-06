@@ -1,14 +1,14 @@
 {
   "version": 1,
   "wikiBaseUrl": "https://seesaawiki.jp/kemono_friends3_5ch",
-  "fetchedAt": "2026-12-05T15:25:13.000Z",
+  "fetchedAt": "2026-12-06T01:35:00.000Z",
   "pages": [
     {
       "name": "MenuBar1",
       "url": "https://seesaawiki.jp/kemono_friends3_5ch/d/MenuBar1",
       "contentFile": "MenuBar1.seesaawiki",
       "remoteUpdatedAt": "2026-12-05T13:08:14.000Z",
-      "localUpdatedAt": "2026-12-05T12:55:25.000Z",
+      "localUpdatedAt": "2026-12-05T13:08:14.000Z",
       "deleted": false
     },
     {
@@ -2639,8 +2639,8 @@
       "name": "ショップ",
       "url": "https://seesaawiki.jp/kemono_friends3_5ch/d/%a5%b7%a5%e7%a5%c3%a5%d7",
       "contentFile": "ショップ.seesaawiki",
-      "remoteUpdatedAt": "2026-10-12T11:56:54.000Z",
-      "localUpdatedAt": "2026-10-12T11:56:54.000Z",
+      "remoteUpdatedAt": "2026-12-05T16:05:03.000Z",
+      "localUpdatedAt": "2026-12-05T16:05:03.000Z",
       "deleted": false
     },
     {
@@ -14073,7 +14073,7 @@
       "contentFile": "シーサーバル道場（β2-40）.seesaawiki",
       "remoteUpdatedAt": "2026-12-05T15:17:37.000Z",
       "deleted": false,
-      "localUpdatedAt": "2026-12-04T23:58:51.000Z"
+      "localUpdatedAt": "2026-12-05T15:17:37.000Z"
     },
     {
       "name": "じょーとー獅子道場（2026年12月～2027年1月）",
@@ -14097,7 +14097,7 @@
       "contentFile": "フレンズおてつだい機能.seesaawiki",
       "remoteUpdatedAt": "2026-12-05T13:07:37.000Z",
       "deleted": false,
-      "localUpdatedAt": "2026-12-05T12:36:09.000Z"
+      "localUpdatedAt": "2026-12-05T13:07:37.000Z"
     },
     {
       "name": "ずっとともだち",

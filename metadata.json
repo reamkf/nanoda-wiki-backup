@@ -1,7 +1,7 @@
 {
   "version": 1,
   "wikiBaseUrl": "https://seesaawiki.jp/kemono_friends3_5ch",
-  "fetchedAt": "2026-12-12T02:55:45.000Z",
+  "fetchedAt": "2026-12-13T05:45:58.000Z",
   "pages": [
     {
       "name": "MenuBar1",
@@ -2040,7 +2040,7 @@
       "url": "https://seesaawiki.jp/kemono_friends3_5ch/d/%a3%d1%a1%f5%a3%c1",
       "contentFile": "Ｑ＆Ａ.seesaawiki",
       "remoteUpdatedAt": "2026-12-13T03:41:22.000Z",
-      "localUpdatedAt": "2026-11-01T10:19:09.000Z",
+      "localUpdatedAt": "2026-12-13T03:41:22.000Z",
       "deleted": false
     },
     {
@@ -14063,9 +14063,9 @@
       "name": "ウミガラス",
       "url": "https://seesaawiki.jp/kemono_friends3_5ch/d/%a5%a6%a5%df%a5%ac%a5%e9%a5%b9",
       "contentFile": "ウミガラス.seesaawiki",
-      "remoteUpdatedAt": "2026-12-12T05:40:25.000Z",
+      "remoteUpdatedAt": "2026-12-13T05:47:08.000Z",
       "deleted": false,
-      "localUpdatedAt": "2026-12-12T05:40:25.000Z"
+      "localUpdatedAt": "2026-12-13T05:47:08.000Z"
     },
     {
       "name": "シーサーバル道場（β2-40）",
@@ -14129,7 +14129,7 @@
       "contentFile": "ヒッパリオン.seesaawiki",
       "remoteUpdatedAt": "2026-12-12T21:02:28.000Z",
       "deleted": false,
-      "localUpdatedAt": "2026-12-12T05:40:36.000Z"
+      "localUpdatedAt": "2026-12-12T21:02:28.000Z"
     }
   ]
 }

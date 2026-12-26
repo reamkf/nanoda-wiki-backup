@@ -164,6 +164,7 @@
 *寒冷地
 |center|center|left|center:size(9)|left|left|c
 |r[bgcolor(#dcdcdc)]:~ ☆ |>||size():属性|種別|効果|備考|
+|☆4|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/483e143b34cdb1dd.png,55,no_link)|[[ホロケウ]]|&color(#0075c8){'' リラックス ''}~~&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/OEyQU1TXsg.png,40,no_link)|とくせい|自身のかいひが15%増加する||
 |☆4|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/b9a6155606ec5f05.png,55,no_link)|[[ニホンツキノワグマ]]|&color(#0075c8){'' リラックス ''}~~&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/OEyQU1TXsg.png,40,no_link)|とくせい|自身の与ダメージが10%減少し~~被ダメージが10%減少する||
 |☆4|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/f5cecbf64ddd0d81.png,55,no_link)|[[クルペオギツネ]]|&color(#009e25){'' フレンドリー ''}~~&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/1A7oOIefKg.png,40,no_link)|とくせい|自身の与ダメージが15%減少し~~自身を除く味方全体の与ダメージが20%増加する||
 |☆4|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/DQFkA74Dee.jpeg,55,no_link)|[[ユキウサギ]]|&color(#0075c8){'' リラックス ''}~~&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/OEyQU1TXsg.png,40,no_link)|とくせい|自身の与ダメージが10％増加する||
@@ -201,6 +202,8 @@
 |^|^|^|^|なないろとくせい|フレンドリー(緑)属性の味方の与ダメージが10％増加する||
 |☆4|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/oEbyx006Ct.png,55,no_link)|[[ギンギツネ]]|&color(#ffb3b3){'' ラブリー ''}~~&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/4NWcmHe3Ol.png,40,no_link)|キセキとくせい|かいひが15％増加する||
 ||||||||
+|☆4|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/518994bf173cca69.png,55,no_link)|[[たとえ追われていようと]]|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/PrbmdBx8J4.png,40,no_link)|とくせい(変化前)|自身のかいひが5%増加する||
+|^|^|^|^|とくせい(変化後)|自身のかいひが&color(red){7%}増加する||
 |☆4|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/2be01fe2e1f0c935.png,55,no_link)|[[雪の上をごろごろと]]|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/qgiGkSmtiA.png,40,no_link)|とくせい(変化前)|毎ターン自身のたいりょくが2%回復する||
 |^|^|^|^|とくせい(変化後)|毎ターン自身のたいりょくが&color(red){3%}回復する||
 |☆4|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/7DQENE5o_t.jpg,55,no_link)|[[伝統の味]]|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/qgiGkSmtiA.png,40,no_link)|とくせい(変化前)|毎ターンたいりょくが2%回復する||
@@ -251,6 +254,7 @@
 *夜
 |center|center|left|center:size(9)|left|left|c
 |r[bgcolor(#dcdcdc)]:~ ☆ |>||size():属性|種別|効果|備考|
+|☆4|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/483e143b34cdb1dd.png,55,no_link)|[[ホロケウ]]|&color(#0075c8){'' リラックス ''}~~&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/OEyQU1TXsg.png,40,no_link)|とくせい|毎ターン自身のMPが4増加する||
 |☆4|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/5951768291ebe1a7.png,55,no_link)|[[ヒスイノヅチ]]|&color(#a6cf00){'' アクティブ ''}~~&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/sbHG16adu9.png,40,no_link)|とくせい|相手全体の攻撃命中率を10%減少させる||
 |☆4|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/5930c2aee8bd57a2.png,55,no_link)|[[モスマン]]|&color(red){'' ファニー ''}~~&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/vXf03Kpfcp.png,40,no_link)|キセキとくせい|相手全体のからげんき、ズキンズキン、ちぐはぐリズム耐性(低)を減少させる||
 |☆4|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/9cb71888d8960430.png,55,no_link)|[[チュパカブラ]]|&color(#ffb3b3){'' ラブリー ''}~~&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/4NWcmHe3Ol.png,40,no_link)|キセキとくせい|相手全体の与ダメージを追加で10%減少させる|時間条件なしで5%減少|

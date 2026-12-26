@@ -19,7 +19,7 @@
 //|!LV90+野生大解放|6|情報募集中|情報募集中|情報募集中|情報募集中|情報募集中|^|^|
 //|!LV99+野生大解放|6|情報募集中|情報募集中|情報募集中|情報募集中|^|^|^|
 //+野生大解放の2列は野生大解放まだのフレンズの場合コメントアウトする
-//|!実装|2026/12/24|限定|シナリオ亜種|
+//|!実装|2026/12/24|限定|シナリオ|
 //|!強化条件|けも級：☆4　フォトポケ：情報募集中　野生解放：野生4　なないろとくせい：無|
 //||center|center|center|center|c
 //|r[bgcolor(#dcdcdc)]:~オーダーフラッグ|所持枚数|増加量|ダメージアップ|野生大解放時|
@@ -161,22 +161,19 @@
 失敗パターンはコチョコチョ1を2回繰り返し
 [END]
 [+]掛け合い
-情報募集中
-//掛け合い確認後に相手ごとの表を記入する
-//{|class="edit"
-//|bgcolor(#ccc):||c
-//|!クエスト開始時||
-//|^||
-//|!WAVE移行時||
-//|^||
-//|!クエスト終了時||
-//|^||
-//|!ギブアップ時||
-//|^||
-//|}
-//実装がない場合は下記のコメントアウトを外す
-//現在、掛け合いのあるフレンズはいないようダネ。
-//別属性フレンズの場合は通常のフレンズのセリフ集を参照
+**マカミ
+{|class="edit"
+|bgcolor(#ccc):||c
+|!クエスト開始時|&fukidashi(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/483e143b34cdb1dd.png){情報募集中}|
+|^|&fukidashi(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/W91PY297Li.png,right){情報募集中}|
+|!WAVE移行時|&fukidashi(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/483e143b34cdb1dd.png){情報募集中}|
+|^|&fukidashi(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/W91PY297Li.png,right){情報募集中}|
+|!クエスト終了時|&fukidashi(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/483e143b34cdb1dd.png){情報募集中}|
+|^|&fukidashi(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/W91PY297Li.png,right){情報募集中}|
+|!ギブアップ時|&fukidashi(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/483e143b34cdb1dd.png){情報募集中}|
+|^|&fukidashi(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/W91PY297Li.png,right){情報募集中}|
+|}
+[[%%%マカミ　セリフ集%%%>マカミ#serifu]]
 [END]
 [+]その他
 {|class="edit"
@@ -238,7 +235,7 @@
 |}
 [END]
 **掛け合い相手リンク
-情報募集中
+|[[&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/W91PY297Li.png,70)>マカミ#serifu]]|
 
 *実際の動物について
  ''かつて北海道にはエゾオオカミというタイリクオオカミの亜種~~が生息していました。明治に入り開拓が進むとエサのエゾシカ~~が減少したり、家畜被害対策の駆除が行われたり、また病気な~~どもあって絶滅してしまったのです。アイヌの人々はホロケウ~~（狼）カムイ（神）と呼び、神格化していました。''

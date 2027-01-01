@@ -240,6 +240,7 @@
 *昼/夜ではない
 |center|center|left|center:size(9)|left|left|c
 |r[bgcolor(#dcdcdc)]:~ ☆ |>||size():属性|種別|効果|備考|
+|☆4|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/0c4af433a8cea4e8.png,55,no_link)|[[&size(10){&color(red){【もこもこ☆ファッションリーダー】}}~~ヒツジ>【もこもこ☆ファッションリーダー】ヒツジ]]|&color(#ffb3b3){'' ラブリー ''}~~&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/4NWcmHe3Ol.png,40,no_link)|とくせい|味方全体の与ダメージが15%増加し~~毎ターンラブリー(桃)属性の味方のMPが2増加する|夜ではない場合|
 |☆4|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/2e45e66e53580e78.png,55,no_link)|[[ウミイグアナ]]|&color(red){'' ファニー ''}~~&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/vXf03Kpfcp.png,40,no_link)|とくせい|自身のたいりょく回復量が30%増加する||
 |☆4|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/88e404505c537c9f.png,55,no_link)|[[&size(10){&color(red){【神代の白き翼】}}~~ヤタガラス>【神代の白き翼】ヤタガラス]]|&color(#ffb3b3){'' ラブリー ''}~~&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/4NWcmHe3Ol.png,40,no_link)|キセキとくせい|味方全体の与ダメージが30%増加し~~毎ターン自身のたいりょくが10%回復する||
 |☆4|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/cafcc4e192115549.png,55,no_link)|[[シロフクロウ]]|&color(#88abda){'' マイペース ''}~~&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/w4NXdo915I.png,40,no_link)|とくせい|マイペース(水)属性の味方の与ダメージが20%増加し~~毎ターンMPが3増加する||
@@ -254,6 +255,7 @@
 *夜
 |center|center|left|center:size(9)|left|left|c
 |r[bgcolor(#dcdcdc)]:~ ☆ |>||size():属性|種別|効果|備考|
+|☆4|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/0c4af433a8cea4e8.png,55,no_link)|[[&size(10){&color(red){【もこもこ☆ファッションリーダー】}}~~ヒツジ>【もこもこ☆ファッションリーダー】ヒツジ]]|&color(#ffb3b3){'' ラブリー ''}~~&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/4NWcmHe3Ol.png,40,no_link)|キセキとくせい|味方全体の被ダメージが20%減少し~~毎ターンたいりょくが3%回復する|時間条件なしでラブリー(桃)属性の味方の被ダメージが5%減少|
 |☆4|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/483e143b34cdb1dd.png,55,no_link)|[[ホロケウ]]|&color(#0075c8){'' リラックス ''}~~&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/OEyQU1TXsg.png,40,no_link)|とくせい|毎ターン自身のMPが4増加する||
 |☆4|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/5951768291ebe1a7.png,55,no_link)|[[ヒスイノヅチ]]|&color(#a6cf00){'' アクティブ ''}~~&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/sbHG16adu9.png,40,no_link)|とくせい|相手全体の攻撃命中率を10%減少させる||
 |☆4|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/5930c2aee8bd57a2.png,55,no_link)|[[モスマン]]|&color(red){'' ファニー ''}~~&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/vXf03Kpfcp.png,40,no_link)|キセキとくせい|相手全体のからげんき、ズキンズキン、ちぐはぐリズム耐性(低)を減少させる||

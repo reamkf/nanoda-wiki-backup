@@ -293,6 +293,10 @@
 *課金商品詳細
 価格はAndroid・iOS・Windows(DMM版)共通
 
+**課金パック一覧
+&size(20){''[[こちら>https://reamkf.github.io/wiki-nanodesu/paid-packs#paid-packs-ranking]] にまとめています｡''}
+パック一覧の他､アイテム単価ランキング､販売頻度・次回予想､フレンズ・フォトの販売実績も載せています｡
+
 **キラキラ単価
 キラキラのみの購入。無償キラキラがおまけについている。
 高額な商品ほど無償キラキラが多めに加算されるため、まとめ買いすることで単価が下がる。
@@ -341,42 +345,39 @@
 |right:10000円|right:667個|right:583個|right:1250個|right:8円/個|期間限定((https://kemono-friends-3.jp/webview/game/webinfo/detail/008049iSVzBXgx.html))~~3周年記念など|
 [END]
 **アイテム単価
-キラキラや他のアイテムは考慮せず、ある特定のアイテムを最も安価に集めることができたパックとその時の単価を
-2022年の価格改定以降に発売されたパックから求めた表です。
+&size(20){''[[こちらのページ>https://reamkf.github.io/wiki-nanodesu/paid-packs#paid-packs-ranking]] へ移動しました｡''}
 
+キラキラや他のアイテムは考慮せず、ある特定のアイテムを最も安価に集めることができたパックとその時の単価を求めた表です。
 現在売られているパックが、アイテムを買う上でどれぐらいお得かを考える上での参考にどうぞ。
-
-なお、代表として記載しているパックは、最安単価かつもっとも集計日直近に販売されたパックです。
-記載パックの発売日がかなり古い場合、同じ単価での再販はなかなかされないかもしれません。
-
 ※同名パックでも内容が違う場合があるので、事前によく確認してから買うこと。
-調査期間：2022/10/06～2025/04/20
-{| class="filter custom-css" style="table-layout: fixed; min-width: 820px;"
-|w(60):center:bgcolor(#f8f8f8):|center:w(200):|center:w(300):|center:w(80):|center:w(80):|center:w(100):|c
-|r[bgcolor(#cccccc)]:~画像|アイテム名|内容|値段~~(1パック)|入手数~~(1パック)|単価|
-|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/d0sr4XGnn4.png,55,no_link)|center:輝きの欠片フォト☆4|left:[[すぺしゃる！輝きの欠片フォト☆4パック>>https://kemono-friends-3.jp/info/detail/012502AaCEYsi6.html]]~~・輝きの欠片フォト☆4×4|left:1500円|left:4個|left:375円/個|
-|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/SksNoqerGp.png,55,no_link)|center:輝きの結晶|left:[[けもフレサマーすぺしゃる育成パックB>>https://kemono-friends-3.jp/info/detail/011277WFX472pN.html]]~~・輝きの結晶×200~~・虹色のアニマルラムネSSR×3~~・ゴールド×200000|left:480円|left:200個|left:2.4円/個|
-|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/RuqiqlJwLZ.png,55,no_link)|center:輝きの欠片|left:[[けもフレサマーすぺしゃる育成パックA>>https://kemono-friends-3.jp/info/detail/011277WFX472pN.html]]~~・輝きの欠片×200~~・ジャパまん(オール)大×200~~・四神玉×1|left:480円|left:200個|left:2.4円/個|
-|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/S3DOam9F5x.png,55,no_link)|center:麒麟のめぐみ|left:[[けもフレサマーすぺしゃる育成パックC>>https://kemono-friends-3.jp/info/detail/011277WFX472pN.html]]~~・麒麟のめぐみ×100~~・四神玉×1~~・ゴールド×200000|left:480円|left:100個|left:4.8円/個|
-|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/gJyyi_IIbP.png,55,no_link)|center:四神玉|left:[[5.5周年記念フレンズ強化デイリーパックA>>https://kemono-friends-3.jp/info/detail/012378Payu13FG.html]]~~・キラキラ(有償)×7~~・輝きの欠片×60~~・四神玉×1~~・ジャパまん手作りセット×1|left:160円|left:1個|left:160円/個|
-|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/Gmg9fbTd2f.png,55,no_link)|center:なないろのたね|left:[[4周年直前！なないろのたねパック>>https://kemono-friends-3.jp/info/detail/009815bAdfjSnK.html]]~~・なないろのたね×5|left:480円|left:5個|left:96円/個|
-|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/rf_cVIqZlx.png,55,no_link)|center:おもいでの石SSR|left:[[おもいでの石パック>>https://kemono-friends-3.jp/info/detail/012116ng3iMp8K.html]]~~・キラキラ(有償)×9~~・おもいでの石SR×6~~・おもいでの石SSR×6|left:800円|left:6個|left:133.34円/個|
-|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/6ypctU2yFv.png,55,no_link)|center:おもいでの石SR|left:[[おもいでの石SRパック>>https://kemono-friends-3.jp/info/detail/0124045CSjTigF.html]]~~・キラキラ(有償)×20~~・おもいでの石SR×10|left:800円|left:10個|left:80円/個|
-|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/xqPXVraM4L.png,55,no_link)|center:虹色のアニマルラムネSSR|left:[[虹色のアニマルラムネパック>>https://kemono-friends-3.jp/info/detail/012116ng3iMp8K.html]]~~・キラキラ(有償)×9~~・虹色のアニマルラムネSR×6~~・虹色のアニマルラムネSSR×6|left:800円|left:6個|left:133.34円/個|
-|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/M4Awg_e5DT.png,55,no_link)|center:虹色のアニマルラムネSR|left:[[輝きの小瓶パック>>https://kemono-friends-3.jp/info/detail/011535KX9tRix8.html]]~~・キラキラ(有償)×10~~・輝きの小瓶×200~~・虹色のアニマルラムネSSR×6~~・虹色のアニマルラムネSR×12|left:1000円|left:12個|left:83.34円/個|
-|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/zk19CVbA6Z.png,55,no_link)|center:輝きの小瓶|left:[[5周年前夜祭とくべつ育成パック>>https://kemono-friends-3.jp/info/detail/011587XC5mFdLL.html]]~~・輝きの結晶×300~~・輝きの小瓶×200~~・おもいでの石SR×5~~・おもいでの石SSR×3~~・ゴールド×1500000~~・スタミナ20回復ドリンク×45|left:1000円|left:200個|left:5円/個|
-|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/3HODK1C1DG.png,55,no_link)|center:ジャパまん(オール)大|left:[[4周年直前！ジャパまんパック>>https://kemono-friends-3.jp/info/detail/009815bAdfjSnK.html]]~~・ジャパまん(オール)大×300~~・輝きの欠片×40|left:480円|left:300個|left:1.6円/個|
-|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/obeLpIn1G4.png,55,no_link)|center:☆4フレンズしょうたいチケット|left:[[☆4フレンズしょうたいチケットパック>>https://kemono-friends-3.jp/info/detail/012116ng3iMp8K.html]]~~・キラキラ(有償)×7~~・☆4フレンズしょうたいチケット×5|left:480円|left:5個|left:96円/個|
-|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/x09oxOfwP9.png,55,no_link)|center:☆4フレンズしょうたい券|left:[[すぺしゃるデイリーパック　その２>>https://kemono-friends-3.jp/info/detail/009550ypL7Lz88.html]]~~・キラキラ(有償)×14~~・☆4フレンズしょうたい券×1~~・スタミナ20回復ドリンク×50~~・しょうたい券×1|left:1000円|left:1個|left:1000円/個|
-|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/kXgdcjl6v3.png,55,no_link)|center:お手入れキット☆3|left:[[年始復刻アクセサリーパックA>>https://kemono-friends-3.jp/info/detail/01207339t764KW.html]]~~・キラキラ(有償)×8~~・とら年だ!がおーっブローチ×2~~・☆4フレンズしょうたいチケット×5~~・輝きの欠片フォト☆4×1~~・ジャパまん手作りセット×1~~・お手入れキット☆3×3|left:1000円|left:3個|left:333.34円/個|
-|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/zcGCr9M8It.png,55,no_link)|center:フォト所持枠+1|left:[[新七夕パック>>https://kemono-friends-3.jp/info/detail/009469xLG8raH8.html]]~~・輝きの小瓶×77~~・虹色のアニマルラムネSSR×7~~・輝きの欠片×77~~・スタミナ20回復ドリンク×77~~・フォト所持枠+1×77~~・輝きの結晶×77|left:2000円|left:77個|left:25.98円/個|
-|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/QpARntE3DX.png,55,no_link)|center:スタミナ20回復ドリンク|left:[[冬本番！冬眠食料パック>>https://kemono-friends-3.jp/info/detail/008456ZrMsL8NV.html]]~~・キラキラ(有償)×10~~・スタミナ20回復ドリンク×100~~・ジャパまん(オール)大×50|left:480円|left:100個|left:4.8円/個|
-|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/bzxwhysB2V.png,55,no_link)|center:ジャパまんフォト☆3|left:[[バレンタイン満喫パック>>https://kemono-friends-3.jp/info/detail/0122245xm3VJL3.html]]~~・スタミナ20回復ドリンク×100~~・ジャパまんフォト☆3×30~~・輝きの欠片フォト☆4×2~~・ゴールド×1000000~~・ジャパまん手作りセット×1|left:1200円|left:30個|left:40円/個|
-|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/B8UtimEu1z.png,55,no_link)|center:インテリアメダル|left:[[年末大掃除模様替えパック>>https://kemono-friends-3.jp/info/detail/0085243ka5KmVJ.html]]~~・キラキラ(有償)×40~~・年末模様替えインテリア交換券×10~~・インテリアメダル×40|left:1500円|left:40個|left:37.5円/個|
-|&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/n19LSpoMq0.png,55,no_link)|center:おしゃれメダル|left:[[なかよし強化パック>>https://kemono-friends-3.jp/info/detail/012462Q3fDSnFm.html]]~~・マジカルキャンディ(オール)大×150~~・おしゃれメダル×10~~・しょうたい券×3~~・ジャパまん手作りセット×2|left:2000円|left:10個|left:200円/個|
-|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/EB8L2rNiNm.png,55,no_link)|center:ジャパまん手作りセット|left:[[5.5周年記念フレンズ強化デイリーパックA>>https://kemono-friends-3.jp/info/detail/012378Payu13FG.html]]~~・キラキラ(有償)×7~~・輝きの欠片×60~~・四神玉×1~~・ジャパまん手作りセット×1|left:160円|left:1個|left:160円/個|
-|&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/Nqf1Y6flny.png,55,no_link)|center:ゴールド|left:[[5周年前夜祭とくべつ育成パック>>https://kemono-friends-3.jp/info/detail/011587XC5mFdLL.html]]~~・輝きの結晶×300~~・輝きの小瓶×200~~・おもいでの石SR×5~~・おもいでの石SSR×3~~・ゴールド×1500000~~・スタミナ20回復ドリンク×45|left:1000円|left:1500000個|left:0.00067円/個|
-|}
+// 調査期間：2022/10/06～2025/04/20
+// {| class="filter custom-css" style="table-layout: fixed; min-width: 820px;"
+// |w(60):center:bgcolor(#f8f8f8):|center:w(200):|center:w(300):|center:w(80):|center:w(80):|center:w(100):|c
+// |r[bgcolor(#cccccc)]:~画像|アイテム名|内容|値段~~(1パック)|入手数~~(1パック)|単価|
+// |&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/d0sr4XGnn4.png,55,no_link)|center:輝きの欠片フォト☆4|left:[[すぺしゃる！輝きの欠片フォト☆4パック>>https://kemono-friends-3.jp/info/detail/012502AaCEYsi6.html]]~~・輝きの欠片フォト☆4×4|left:1500円|left:4個|left:375円/個|
+// |&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/SksNoqerGp.png,55,no_link)|center:輝きの結晶|left:[[けもフレサマーすぺしゃる育成パックB>>https://kemono-friends-3.jp/info/detail/011277WFX472pN.html]]~~・輝きの結晶×200~~・虹色のアニマルラムネSSR×3~~・ゴールド×200000|left:480円|left:200個|left:2.4円/個|
+// |&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/RuqiqlJwLZ.png,55,no_link)|center:輝きの欠片|left:[[けもフレサマーすぺしゃる育成パックA>>https://kemono-friends-3.jp/info/detail/011277WFX472pN.html]]~~・輝きの欠片×200~~・ジャパまん(オール)大×200~~・四神玉×1|left:480円|left:200個|left:2.4円/個|
+// |&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/S3DOam9F5x.png,55,no_link)|center:麒麟のめぐみ|left:[[けもフレサマーすぺしゃる育成パックC>>https://kemono-friends-3.jp/info/detail/011277WFX472pN.html]]~~・麒麟のめぐみ×100~~・四神玉×1~~・ゴールド×200000|left:480円|left:100個|left:4.8円/個|
+// |&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/gJyyi_IIbP.png,55,no_link)|center:四神玉|left:[[5.5周年記念フレンズ強化デイリーパックA>>https://kemono-friends-3.jp/info/detail/012378Payu13FG.html]]~~・キラキラ(有償)×7~~・輝きの欠片×60~~・四神玉×1~~・ジャパまん手作りセット×1|left:160円|left:1個|left:160円/個|
+// |&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/Gmg9fbTd2f.png,55,no_link)|center:なないろのたね|left:[[4周年直前！なないろのたねパック>>https://kemono-friends-3.jp/info/detail/009815bAdfjSnK.html]]~~・なないろのたね×5|left:480円|left:5個|left:96円/個|
+// |&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/rf_cVIqZlx.png,55,no_link)|center:おもいでの石SSR|left:[[おもいでの石パック>>https://kemono-friends-3.jp/info/detail/012116ng3iMp8K.html]]~~・キラキラ(有償)×9~~・おもいでの石SR×6~~・おもいでの石SSR×6|left:800円|left:6個|left:133.34円/個|
+// |&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/6ypctU2yFv.png,55,no_link)|center:おもいでの石SR|left:[[おもいでの石SRパック>>https://kemono-friends-3.jp/info/detail/0124045CSjTigF.html]]~~・キラキラ(有償)×20~~・おもいでの石SR×10|left:800円|left:10個|left:80円/個|
+// |&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/xqPXVraM4L.png,55,no_link)|center:虹色のアニマルラムネSSR|left:[[虹色のアニマルラムネパック>>https://kemono-friends-3.jp/info/detail/012116ng3iMp8K.html]]~~・キラキラ(有償)×9~~・虹色のアニマルラムネSR×6~~・虹色のアニマルラムネSSR×6|left:800円|left:6個|left:133.34円/個|
+// |&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/M4Awg_e5DT.png,55,no_link)|center:虹色のアニマルラムネSR|left:[[輝きの小瓶パック>>https://kemono-friends-3.jp/info/detail/011535KX9tRix8.html]]~~・キラキラ(有償)×10~~・輝きの小瓶×200~~・虹色のアニマルラムネSSR×6~~・虹色のアニマルラムネSR×12|left:1000円|left:12個|left:83.34円/個|
+// |&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/zk19CVbA6Z.png,55,no_link)|center:輝きの小瓶|left:[[5周年前夜祭とくべつ育成パック>>https://kemono-friends-3.jp/info/detail/011587XC5mFdLL.html]]~~・輝きの結晶×300~~・輝きの小瓶×200~~・おもいでの石SR×5~~・おもいでの石SSR×3~~・ゴールド×1500000~~・スタミナ20回復ドリンク×45|left:1000円|left:200個|left:5円/個|
+// |&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/3HODK1C1DG.png,55,no_link)|center:ジャパまん(オール)大|left:[[4周年直前！ジャパまんパック>>https://kemono-friends-3.jp/info/detail/009815bAdfjSnK.html]]~~・ジャパまん(オール)大×300~~・輝きの欠片×40|left:480円|left:300個|left:1.6円/個|
+// |&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/obeLpIn1G4.png,55,no_link)|center:☆4フレンズしょうたいチケット|left:[[☆4フレンズしょうたいチケットパック>>https://kemono-friends-3.jp/info/detail/012116ng3iMp8K.html]]~~・キラキラ(有償)×7~~・☆4フレンズしょうたいチケット×5|left:480円|left:5個|left:96円/個|
+// |&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/x09oxOfwP9.png,55,no_link)|center:☆4フレンズしょうたい券|left:[[すぺしゃるデイリーパック　その２>>https://kemono-friends-3.jp/info/detail/009550ypL7Lz88.html]]~~・キラキラ(有償)×14~~・☆4フレンズしょうたい券×1~~・スタミナ20回復ドリンク×50~~・しょうたい券×1|left:1000円|left:1個|left:1000円/個|
+// |&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/kXgdcjl6v3.png,55,no_link)|center:お手入れキット☆3|left:[[年始復刻アクセサリーパックA>>https://kemono-friends-3.jp/info/detail/01207339t764KW.html]]~~・キラキラ(有償)×8~~・とら年だ!がおーっブローチ×2~~・☆4フレンズしょうたいチケット×5~~・輝きの欠片フォト☆4×1~~・ジャパまん手作りセット×1~~・お手入れキット☆3×3|left:1000円|left:3個|left:333.34円/個|
+// |&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/zcGCr9M8It.png,55,no_link)|center:フォト所持枠+1|left:[[新七夕パック>>https://kemono-friends-3.jp/info/detail/009469xLG8raH8.html]]~~・輝きの小瓶×77~~・虹色のアニマルラムネSSR×7~~・輝きの欠片×77~~・スタミナ20回復ドリンク×77~~・フォト所持枠+1×77~~・輝きの結晶×77|left:2000円|left:77個|left:25.98円/個|
+// |&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/QpARntE3DX.png,55,no_link)|center:スタミナ20回復ドリンク|left:[[冬本番！冬眠食料パック>>https://kemono-friends-3.jp/info/detail/008456ZrMsL8NV.html]]~~・キラキラ(有償)×10~~・スタミナ20回復ドリンク×100~~・ジャパまん(オール)大×50|left:480円|left:100個|left:4.8円/個|
+// |&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/bzxwhysB2V.png,55,no_link)|center:ジャパまんフォト☆3|left:[[バレンタイン満喫パック>>https://kemono-friends-3.jp/info/detail/0122245xm3VJL3.html]]~~・スタミナ20回復ドリンク×100~~・ジャパまんフォト☆3×30~~・輝きの欠片フォト☆4×2~~・ゴールド×1000000~~・ジャパまん手作りセット×1|left:1200円|left:30個|left:40円/個|
+// |&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/B8UtimEu1z.png,55,no_link)|center:インテリアメダル|left:[[年末大掃除模様替えパック>>https://kemono-friends-3.jp/info/detail/0085243ka5KmVJ.html]]~~・キラキラ(有償)×40~~・年末模様替えインテリア交換券×10~~・インテリアメダル×40|left:1500円|left:40個|left:37.5円/個|
+// |&ref(https://image02.seesaawiki.jp/k/h/kemono_friends3_5ch/n19LSpoMq0.png,55,no_link)|center:おしゃれメダル|left:[[なかよし強化パック>>https://kemono-friends-3.jp/info/detail/012462Q3fDSnFm.html]]~~・マジカルキャンディ(オール)大×150~~・おしゃれメダル×10~~・しょうたい券×3~~・ジャパまん手作りセット×2|left:2000円|left:10個|left:200円/個|
+// |&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/EB8L2rNiNm.png,55,no_link)|center:ジャパまん手作りセット|left:[[5.5周年記念フレンズ強化デイリーパックA>>https://kemono-friends-3.jp/info/detail/012378Payu13FG.html]]~~・キラキラ(有償)×7~~・輝きの欠片×60~~・四神玉×1~~・ジャパまん手作りセット×1|left:160円|left:1個|left:160円/個|
+// |&ref(https://image01.seesaawiki.jp/k/h/kemono_friends3_5ch/Nqf1Y6flny.png,55,no_link)|center:ゴールド|left:[[5周年前夜祭とくべつ育成パック>>https://kemono-friends-3.jp/info/detail/011587XC5mFdLL.html]]~~・輝きの結晶×300~~・輝きの小瓶×200~~・おもいでの石SR×5~~・おもいでの石SSR×3~~・ゴールド×1500000~~・スタミナ20回復ドリンク×45|left:1000円|left:1500000個|left:0.00067円/個|
+// |}
+
 &aname(kakin_passport)
 **月間パスポート
 有効期間中に以下のような様々な特典を得られる商品。
@@ -677,6 +678,9 @@ ver1.6.0（2020年7月8日アップデート）においてアライグマとフ
 これら以外のパックはこのゲームのかなり初期から存在するパックで、2020年の夏ごろに内容や価格が固まってからは、Appleの価格改定による微調整を除いて当時と変化がない状態で販売されている。
 そのため、アイテムの入手性が向上し単価も相当下がっている現在では割高感が否めず、毎月購入するほど魅力的かと言われると微妙と言わざるを得ない。
 **期間限定パック
+&size(20){''[[こちら>https://reamkf.github.io/wiki-nanodesu/paid-packs#paid-packs-ranking]] に最新のパック一覧をまとめています｡''}
+以下の情報は古い可能性があります｡
+
 ***定期的に販売されている限定パック
 集計日から直近約2ヶ月以内に同じ名前で2回以上発売された期間限定パックのリストです。
 パックの名前で拾っているため、中身が同じでも毎回名前が変わるものは対象外となります。
